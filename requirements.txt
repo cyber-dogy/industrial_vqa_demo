@@ -1,0 +1,21 @@
+# 核心依赖
+torch==2.4.1
+torchvision==0.19.1
+
+# Transformers 和模型相关
+transformers>=4.45.0,<5.0
+accelerate>=0.34.0
+peft>=0.12.0
+bitsandbytes>=0.43.0
+qwen-vl-utils>=0.0.8
+
+# Web界面
+gradio>=4.0.0
+
+# 其他工具
+pillow>=10.0.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# 可选：用于模型下载（国内镜像）
+# modelscope>=1.20.0
