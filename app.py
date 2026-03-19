@@ -158,7 +158,6 @@ def create_ui():
                     label="对话记录",
                     height=500,
                     show_label=False,
-                    bubble_full_width=False,
                     avatar_images=(None, "🤖"),  # 用户无头像，助手用机器人
                 )
                 

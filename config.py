@@ -7,7 +7,8 @@ from pathlib import Path
 
 # ========== 模型配置 ==========
 # 模型路径（相对于项目根目录）
-MODEL_PATH = "./model_cache/qwen/Qwen2-VL-2B-Instruct"
+#MODEL_PATH = "./model_cache/qwen/Qwen2-VL-2B-Instruct"
+MODEL_PATH = "E:/code/industrial_vqa/model_cache/qwen/Qwen2-VL-2B-Instruct"
 
 # 如果没有本地模型，使用 Hugging Face 模型名（需要联网下载）
 # MODEL_PATH = "Qwen/Qwen2-VL-2B-Instruct"
